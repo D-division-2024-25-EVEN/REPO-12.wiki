@@ -14,7 +14,7 @@ This repository documents the complete journey of our project, from ideation to 
 > - 👤 Member 4: Srinivas Nayak
 >
 > **Guide/Supervisor**: *N Akshaykumar*  
-> **Problem Statement**: [One-line summary of the problem you are solving]
+> **Problem Statement**: Simplify and enhance user control over mouse functions to improve productivity and accessibility through customizable and intuitive mouse automation.
 
 ---
 
