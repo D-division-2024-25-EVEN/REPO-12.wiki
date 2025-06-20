@@ -21,5 +21,3 @@
   - `.ipt` (part files)
   - `.iam` (assembly files)
 * **Note**: Upload a `.zip` file containing all the above-mentioned files.
-
----
