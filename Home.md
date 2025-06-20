@@ -6,10 +6,13 @@ This repository documents the complete journey of our project, from ideation to 
 
 ## 📌 Project Overview
 
-> **Project Name**: *[Enter your project name]*  
-> **Team Members**: [List names or link to Team information section]  
-> **Guide/Supervisor**: *[Name of faculty/mentor]*  
-> **Domain**: [E.g., Automation, Healthcare, Robotics, etc.]  
+> **Project Name**: *Mouse Master*  
+> **Team Members**:
+> - 👤 Member 1: Vedant R. Khot
+> - 👤 Member 2: Chhavi Mishra
+> - 👤 Member 3: Anusha Hebsur
+> - 👤 Member 4: Srinivas Nayak
+> **Guide/Supervisor**: *N Akshaykumar*  
 > **Problem Statement**: [One-line summary of the problem you are solving]
 
 ---
