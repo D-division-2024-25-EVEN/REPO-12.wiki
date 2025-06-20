@@ -12,6 +12,7 @@ This repository documents the complete journey of our project, from ideation to 
 > - 👤 Member 2: Chhavi Mishra
 > - 👤 Member 3: Anusha Hebsur
 > - 👤 Member 4: Srinivas Nayak
+>
 > **Guide/Supervisor**: *N Akshaykumar*  
 > **Problem Statement**: [One-line summary of the problem you are solving]
 
