@@ -54,9 +54,3 @@ This wiki is structured according to the standard product development lifecycle:
 - 📝 [Issue Tracker](../issues)  
 - 🧠 [Project Board / Kanban](../projects)
 
----
-
-## 📬 Contact
-
-For queries, feedback, or collaboration:  
-📧 [your-email@example.com]
